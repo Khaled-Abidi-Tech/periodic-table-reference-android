@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Periodic Table Reference</string>
+    <string name="student_name">Khaled Abidi</string>
+    <string name="matricule">Periodic Table Reference</string>
+    <string name="titre_elements">Tableau périodique</string>
+    <string name="erreur_chargement">Impossible de charger elements.json</string>
+    <string name="menu_tableau">Tableau périodique sur Wikipédia</string>
+    <string name="menu_navigateur">Ouvrir dans le navigateur</string>
+    <string name="menu_retour">Retour à l\'accueil</string>
+    <string name="url_tableau">https://fr.wikipedia.org/wiki/Tableau_périodique_des_éléments</string>
+    <string name="navigateur_indisponible">Aucun navigateur Web n’est disponible.</string>
+    <string name="element_indisponible">Les données de cet élément ne sont pas disponibles.</string>
+    <string name="url_wikipedia_indisponible">La page Wikipédia de cet élément n’est pas disponible.</string>
+    <string name="valeur_inconnue">Inconnue</string>
+    <string name="element_nom">Nom : %1$s</string>
+    <string name="element_numero">Numéro atomique : %1$s</string>
+    <string name="element_periode">Période : %1$s</string>
+    <string name="element_masse">Masse atomique : %1$s</string>
+    <string name="element_densite">Densité : %1$s</string>
+    <string name="element_phase">Phase : %1$s</string>
+</resources>

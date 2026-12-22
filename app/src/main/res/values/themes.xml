@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.PeriodicTableReference" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">#145A45</item>
+        <item name="colorPrimaryDark">#0E3F31</item>
+        <item name="colorAccent">#145A45</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>
