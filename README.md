@@ -43,3 +43,11 @@ Open the project in Android Studio, sync Gradle, and run the `app` configuration
 ```
 
 On Windows, use `gradlew.bat` instead.
+
+## Présentation française
+
+Application Android de consultation de données JSON, avec grille adaptative et navigation vers les détails. Les données livrées sont celles de l’archive du projet.
+
+## Portfolio professionnel / Developer portfolio
+
+[Case studies · Études de cas](https://khaled-abidi-tech.github.io/#projects)
