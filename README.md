@@ -44,6 +44,12 @@ Open the project in Android Studio, sync Gradle, and run the `app` configuration
 
 On Windows, use `gradlew.bat` instead.
 
+## Manual verification checklist
+
+- Open the grid in portrait and landscape and select an element.
+- Verify that all six data fields render in the detail view.
+- Test the external browser link and WebView online; confirm that the bundled grid still works without a network.
+
 ## Présentation française
 
 Application Android de consultation de données JSON, avec grille adaptative et navigation vers les détails. Les données livrées sont celles de l’archive du projet.
